@@ -1,0 +1,353 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { 
+    height: 100%; font-family: 'Inter', system-ui, Arial, sans-serif; color: #2e2e2e; background: #f7e6c8;
+}
+
+
+/* Utility */
+.container { width: 92%; max-width: 1200px; margin: 0 auto; }
+
+
+/*HEADER*/
+.Quintero {
+  background-color: #f7e6c8;
+ padding: 30px 0;
+}
+
+.header {
+  max-width: 1200px;
+  margin: 0 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-encabezado {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 50px;
+  height: auto;
+}
+
+.titulo h1 {
+  font-size: 1.2rem;
+  color: #3b2b1a;
+  margin: 0;
+}
+
+.titulo p {
+  font-size: 0.9rem;
+  color: #3b2b1a;
+  margin: 0;
+}
+
+
+/*PARA COMPRAR*/
+.comprar {
+    background:#d19b3f; padding:10px 14px; color:#fff; border-radius:8px; text-decoration:none; margin-left:auto; font-weight:700;
+}
+
+.boton-menu {
+    display:none; background:transparent; border:0; font-size:1.25rem; margin-left:8px;
+}
+
+/*PARA NAVEGAR*/
+.menu-container {
+  background-color: #f7e6c8;
+  margin-top: 30px;
+}
+
+.linea-amarilla {
+  height: 4px;
+  background-color: #d4a017;
+}
+
+.main-nav ul {
+  list-style: none;
+  padding: 0 60px;
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #3b2b1a;
+  font-weight: bold;
+}
+
+.main-nav a:hover {
+  color: #c18b2e;
+}
+
+
+/*PRINCIPAL*/
+    .principal{
+        position: relative;
+        width: 100%;
+        height: 400px;
+        background-image: url(../img/Pinturas\ Botero.png);
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /*SEMITRANSPARENCIA*/
+    .overlay {
+        background-color: rgba(255, 255, 255, 0.3);
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 55px 0;
+        text-align: center;
+    }
+
+    /*TEXTO*/
+    .texto-principal h2{
+    font-size: 40px;
+    font-weight: 800;
+    color: #3b2b1a;
+    margin: 0;
+    }
+
+    .texto-principal p{
+    font-size: 25px;
+    color: #3b2b1a;
+    font-weight: 800;
+    margin-top: 10px;
+    }
+
+/*FIN DEL PRINCIPAL*/
+
+
+/*CONTENIDO*/
+.Ana {
+  background-color: #f8e6c9;
+  padding: 60px 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+  font-family: Arial, sans-serif;
+  color: #3b2b1a;
+}
+
+.bloque {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 60px;
+  max-width: 1100px;
+  width: 100%;
+}
+
+.texto {
+  flex: 1;
+  text-align: left;
+}
+
+.texto h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.texto p {
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.boton {
+  background-color: #d8a437;
+  border: none;
+  color: #3b2b1a;
+  font-weight: bold;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.boton:hover {
+  background-color: #c18b2e;
+}
+
+.contenido {
+  flex: 1.5;
+  text-align: center;
+}
+
+.contenido img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.contenido p {
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.imagenes {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.Maxito {
+  text-align: center;
+}
+
+.Maxito img {
+  width: 110px;
+  border-radius: 5px;
+}
+
+.Maxito p {
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+
+/*ENTRADAS*/
+.entradas {
+  background-color: #f7e6c8;
+  padding: 60px 80px;
+  color: #3b2b1a;
+}
+
+.Titulo {
+  color: white;
+  font-weight: 800;
+  font-size: 26px;
+  padding: 15px 25px;
+  border-radius: 5px;
+  display: inline-block;
+  margin-bottom:40px;
+  background-color: #bf5e1f;
+}
+
+.grupo-entradas {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.boletas {
+  display: flex;
+  gap: 30px;
+  background-color: #bf5e1f;
+  padding:70px;
+  border-radius: 20px;
+}
+
+.boleta {
+  background-color: #fff3e0;
+  border-radius: 10px;
+  text-align: center;
+  padding: 25px 30px;
+  width: 190px;
+  color: #3b2b1a;
+  transition: transform 0.3s ease;
+}
+
+.boleta:hover {
+  transform: scale(1.05);
+}
+
+.boleta h3 {
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.boleta .precio {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.boleta button {
+  background-color: #bf5e1f;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.boleta button:hover {
+  background-color: #a94f1b;
+}
+
+.ilustracion img {
+  width: 350px;
+  height: auto;
+}
+
+/* FOOTER*/
+.site-footer {
+     border-top: 1px solid #e4d6c2;
+      padding:18px 0; margin-top:18px;
+}
+
+.footer-inner { 
+    display:flex;
+    justify-content:space-between; 
+    align-items:center;
+}
+
+/*BOTONES*/
+.boton {
+    display:inline-block; 
+    background:#d19b3f; 
+    color:#fff; padding:8px 12px; 
+    border-radius:8px; 
+    text-decoration:none; 
+    font-weight:700;
+}
+
+.small-link { 
+    color:#6b5841;
+     text-decoration:underline; 
+}
+
+
+@media (max-width: 600px) {
+    .prev, .next {
+        font-size: 20px;
+        padding: 8px;
+    }
+
+    .dot {
+        width: 12px;
+        height: 12px;
+    }
+}
+
+@media (max-width: 400px) {
+    .prev, .next {
+        font-size: 18px;
+        padding: 6px;
+    }
+
+    .dot {
+        width: 10px;
+        height: 10px;
+    }
+}

@@ -1,0 +1,192 @@
+
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    background-color: #fffaf3;
+    color: #333;
+}
+
+header {
+    background-color: #ff8c42;
+    padding: 15px 0;
+    text-align: center;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover,
+header nav ul li a.activo {
+    color: #222;
+}
+
+
+main {
+    padding: 40px 80px;
+}
+
+.entradas-seccion header h1 {
+    font-size: 32px;
+    color: #ff8c42;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.entradas-seccion header p {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+
+.grupo-entradas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.boletas {
+    background-color: #fff;
+    border: 2px solid #ff8c42;
+    border-radius: 12px;
+    padding: 25px;
+    width: 280px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.boletas:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.boletas h3 {
+    color: #222;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.boletas p {
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+.precio {
+    font-weight: bold;
+    color: #ff8c42;
+    font-size: 18px;
+}
+
+
+.boton {
+    display: inline-block;
+    background-color: #ff8c42;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #e6762e;
+}
+
+
+.info-entradas {
+    background-color: #fff4ea;
+    border-left: 6px solid #ff8c42;
+    padding: 25px 30px;
+    margin-top: 60px;
+    border-radius: 8px;
+}
+
+.info-entradas h2 {
+    color: #ff8c42;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.info-entradas ul {
+    list-style: disc;
+    padding-left: 25px;
+}
+
+.info-entradas li {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+
+.boton-entradas {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 16px;
+}
+
+.boton-entradas a {
+    color: #ff8c42;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.boton-entradas a:hover {
+    text-decoration: underline;
+}
+
+
+footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 60px;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .programacion-seccion {
+    padding: 40px 40px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .bloque-dia {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .programacion-seccion {
+    padding: 30px 20px;
+  }
+
+  .bloque-dia h2 {
+    font-size: 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+}
